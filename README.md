@@ -1,6 +1,6 @@
 # Let's Code
 
-Сайт школы frontend-разработки: курсы на YouTube и статьи на Habr.
+Сайт школы Frontend-разработки: курсы на YouTube и статьи на Habr.
 
 ## Ссылки
 

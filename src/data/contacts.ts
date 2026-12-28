@@ -11,18 +11,6 @@ export const LIST_CONTACTS = {
     url: "https://t.me/letscode_channel",
     title: "Telegram-канал",
   },
-  telegram_chat: {
-    url: "https://t.me/letscode_chat",
-    title: "Telegram-чат",
-  },
-  instagram: {
-    url: "https://www.instagram.com/letscode.dev/",
-    title: "Instagram",
-  },
-  linkedin: {
-    url: "https://www.linkedin.com/groups/9563965/",
-    title: "LinkedIn",
-  },
   author: {
     url: "https://anton-sergeenkov.vercel.app",
     title: "Об авторе",

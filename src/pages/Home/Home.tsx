@@ -6,8 +6,8 @@ import SectionStarter from "./components/SectionStarter"
 
 const Home: React.FC = () => {
   usePageMeta(
-    "Let's Code. Школа frontend-разработки",
-    "Бесплатные курсы и статьи по frontend-разработке, менторство и подготовка к интервью",
+    "Let's Code. Школа Frontend-разработки",
+    "Бесплатные курсы и статьи по Frontend-разработке, менторство и подготовка к интервью",
   )
 
   return (

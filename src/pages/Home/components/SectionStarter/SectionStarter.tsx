@@ -26,7 +26,7 @@ const SectionStarter: React.FC = () => {
               theme="green-lightgreen"
               withSpacing={false}
             >
-              Школа frontend-разработки
+              Школа Frontend-разработки
             </UiTypography>
           </div>
 

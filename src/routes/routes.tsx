@@ -3,8 +3,6 @@ import {
   CodepenLogo,
   CodesandboxLogo,
   GithubLogo,
-  InstagramLogo,
-  LinkedinLogo,
   TelegramLogo,
   User,
   YoutubeLogo,
@@ -37,9 +35,6 @@ export const ROUTES: IUiNavMenuItem[] = [
 
 export const ROUTES_COMMUNITY: IUiNavDropdownItem[] = [
   getItem(LIST_CONTACTS.telegram_channel, <TelegramLogo />),
-  getItem(LIST_CONTACTS.telegram_chat, <TelegramLogo />),
-  getItem(LIST_CONTACTS.instagram, <InstagramLogo />),
-  getItem(LIST_CONTACTS.linkedin, <LinkedinLogo />),
   getItem(LIST_CONTACTS.author, <User />),
 ]
 

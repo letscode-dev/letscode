@@ -12,7 +12,7 @@ const Footer: React.FC = () => {
         className={styles.profile}
         src={logo}
         name="Let's Code"
-        secondaryText="Школа frontend-разработки"
+        secondaryText="Школа Frontend-разработки"
       />
       <UiSocialLinks data={LIST_SOCIALS} />
     </UiFooter>

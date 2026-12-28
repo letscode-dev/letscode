@@ -1,10 +1,4 @@
-import {
-  GithubLogo,
-  InstagramLogo,
-  LinkedinLogo,
-  TelegramLogo,
-  YoutubeLogo,
-} from "@phosphor-icons/react"
+import { GithubLogo, TelegramLogo, YoutubeLogo } from "@phosphor-icons/react"
 import type { IUiSocialLinksItem } from "nordmann-ui"
 
 import { LIST_CONTACTS } from "./contacts"
@@ -25,15 +19,5 @@ export const LIST_SOCIALS: IUiSocialLinksItem[] = [
     icon: <GithubLogo />,
     label: LIST_CONTACTS.github.title,
     href: LIST_CONTACTS.github.url,
-  },
-  {
-    icon: <LinkedinLogo />,
-    label: LIST_CONTACTS.linkedin.title,
-    href: LIST_CONTACTS.linkedin.url,
-  },
-  {
-    icon: <InstagramLogo />,
-    label: LIST_CONTACTS.instagram.title,
-    href: LIST_CONTACTS.instagram.url,
   },
 ]
