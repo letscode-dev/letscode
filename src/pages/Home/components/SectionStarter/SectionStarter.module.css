@@ -1,0 +1,109 @@
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  align-items: center;
+  gap: 64px;
+  padding: 72px 0;
+}
+
+/***************************************************
+CONTENT
+/***************************************************/
+/* Группы — название, описание, направления, кнопки — с одинаковым отступом
+   между ними. У текста межстрочная пустота сверху и снизу обрезана (text-box),
+   поэтому отступ считается от букв */
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 42px;
+  /* Ширина колонки — основа для cqi в размерах названия и подписи */
+  container-type: inline-size;
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Название и подпись — как в портфолио: 26px, вторая строка с градиентом.
+   На узком экране подпись уменьшается, чтобы влезть в колонку:
+   она занимает около 16 своих размеров шрифта */
+.name {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  text-box: trim-both cap alphabetic;
+  text-transform: uppercase;
+}
+
+/* Градиент UiTypography рисуется только внутри блока, а после обрезки
+   хвосты и верхушки букв выходят за него: расширяем фон отступами
+   и возвращаем место отрицательными полями — текст не сдвигается */
+.role {
+  padding-block: 0.25em;
+  margin-block: -0.25em;
+  font-size: min(26px, 6.1cqi);
+  font-weight: 300;
+  line-height: 1.3;
+  text-box: trim-both cap alphabetic;
+  text-transform: uppercase;
+}
+
+.lead {
+  max-width: 560px;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.65;
+  text-wrap: pretty;
+  text-box: trim-both cap alphabetic;
+}
+
+.directions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/***************************************************
+LOGO
+/***************************************************/
+.logo {
+  justify-self: center;
+  width: 135px;
+  height: auto;
+}
+
+/***************************************************
+ADAPTIVE
+/***************************************************/
+@media screen and (max-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+    padding: 48px 0;
+  }
+  .logo {
+    order: -1;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .lead {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,10 @@
+/* В ui-kit футер серый. Здесь перед ним серая секция, поэтому он белый:
+   фоны секций чередуются */
+.footer {
+  background-color: var(--color-white);
+}
+
+/* Знак без подложки: в ui-kit под аватаром сиреневый фон */
+.profile img {
+  background-color: transparent;
+}

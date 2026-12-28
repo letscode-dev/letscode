@@ -1,75 +1,55 @@
-# React + TypeScript + Vite
+# Let's Code
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Сайт школы frontend-разработки: курсы на YouTube и статьи на Habr.
 
-Currently, two official plugins are available:
+## Ссылки
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- https://letscode-dev.vercel.app - Приложение
+- https://www.youtube.com/c/letscode-dev - Курсы на YouTube
+- https://www.npmjs.com/package/nordmann-ui - Ui-Kit Nordmann UI
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Команды
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run dev      # Разработка на http://localhost:5173
+npm run build    # Проверка типов и сборка в dist
+npm run preview  # Посмотреть собранный сайт
+npm run lint     # ESLint вместе с Prettier
+npm run format   # Форматирование Prettier
+npm run ui:local # Подключить локальную nordmann-ui
+npm run commit   # Локальный коммит в Git
+npm run push     # Коммит и отправка на GitHub
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Структура
 
 ```
+├─ public/         # Файлы, доступные по прямой ссылке
+└─ src/            # Код приложения
+   ├─ routes/      # Пункты меню
+   ├─ pages/       # Страницы
+   ├─ components/  # Общие компоненты
+   ├─ data/        # Контакты и соцсети
+   ├─ hooks/       # React-хуки
+   └─ styles.css   # Шрифты и акцентный цвет
+```
+
+---
+
+## Деплой
+
+- Vercel собирает сайт сам после отправки изменений на GitHub. В `vercel.json` все адреса, кроме файлов, ведут на `index.html`: страницы открывает React Router.
+
+---
+
+## Инструкции
+
+- **Добавить курс** — положить обложку в `src/pages/Home/components/SectionCourses/data/img` и добавить запись в `courses.ts` рядом.
+- **Добавить статью** — добавить запись в `src/pages/Home/components/SectionPublications/data/publications.ts`.
+- **Поменять ссылку на соцсеть** — исправить `src/data/contacts.ts`: меню и футер берут адреса оттуда.
+- **Добавить страницу** — создать её в `src/pages`, указать адрес в `src/router.tsx`. Если она нужна в меню, добавить пункт с тем же адресом в `src/routes/routes.tsx`.
+- **Поменять акцентный цвет** — исправить `--color-accent`, `--color-accent-lighter` и `--color-focus` в `src/styles.css`.
