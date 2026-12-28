@@ -19,6 +19,7 @@ const SectionCourses: React.FC = () => {
         fit="cover"
         withLinks={false}
         withOptions
+        themeOptions="dark"
       />
     </UiSection>
   )
